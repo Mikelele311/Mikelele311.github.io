@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.nextcycletechnology.com/sitemap.xml
+Host: https://www.nextcycletechnology.com
